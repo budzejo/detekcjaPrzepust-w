@@ -1,0 +1,40 @@
+# Środowisko i edytor
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Dane rastrowe, chmury punktów, wektory i wagi modelu
+*.laz
+*.las
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.qix
+*.gpkg
+*.zip
+*.7z
+*.pt
+
+# Foldery robocze i wyniki
+ChmuryPunktow/
+dtm_output5.12_czyste/
+dtm_output16.12_od_promotora/
+gotowe_dane_od_promotora16.12/
+intensity_kafle_czyste/
+intensity_output16.12_od_promotora/
+oznaczenie/
+shp_qgis/
+slope_output_czyste/
+wyniki_yolo/
+yolo_dataset_wszystkie_23_kafle/
